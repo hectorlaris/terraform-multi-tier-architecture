@@ -1,0 +1,17 @@
+# Example terraform.tfvars file
+# Uncomment and modify these values to override the defaults
+
+# aws_region = "us-east-1"
+
+# vpc_cidr = "10.0.0.0/16"
+# public_subnet_1_cidr = "10.0.0.0/24"
+# public_subnet_2_cidr = "10.0.1.0/24"
+# app_subnet_1_cidr = "10.0.2.0/24"
+# app_subnet_2_cidr = "10.0.3.0/24"
+# database_subnet_1_cidr = "10.0.4.0/24"
+# database_subnet_2_cidr = "10.0.5.0/24"
+
+# common_tags = {
+#   Environment = "Lab"
+#   Project     = "Lab7"
+# }
